@@ -27,8 +27,8 @@ This GitHub is where I share practical tools and templates that come out of that
 
 I'm happy to talk with anyone working on maritime safety, compliance tooling, or digitalisation at sea and ashore.
 
-- 💼 LinkedIn: [your-profile-link](https://www.linkedin.com/in/your-profile)
-- 📫 Email: your.email@example.com
+- 💼 LinkedIn: www.linkedin.com/in/santosh-nair-31861019
+- 📫 Email: captsantosh@me.com
 
 ---
 
